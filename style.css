@@ -112,14 +112,17 @@ section .infos {
 }
 
 .gameover-text {
-    font-size: 60px;
-    font-weight: 650;
+    font-size: 55px;
+    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
     background: linear-gradient(90deg, #ff0000, #fe5f40, #f28538);
     background-clip: border-box;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    text-shadow: 0 0 12px rgba(255, 0, 0, 1);
-    letter-spacing: 7px;
+    text-shadow: 0 0 12px rgb(247, 45, 45);
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    text-align: center;
 }
 
 .restart {
